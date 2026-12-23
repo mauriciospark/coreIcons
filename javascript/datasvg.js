@@ -694,6 +694,7 @@ mxnet.svg
 mysql.svg
 n8n.svg
 nagios.svg
+nanocurrency.svg
 nats.svg
 near.svg
 neo4j.svg

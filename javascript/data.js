@@ -695,6 +695,7 @@ mxnet.png
 mysql.png
 n8n.png
 nagios.png
+nanocurrency.png
 nats.png
 near.png
 neo4j.png
